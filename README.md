@@ -37,3 +37,31 @@
 *หมายเหตุสถานะ: 🟢 Completed (ส่งแล้ว) | 🟡 In Progress / Pending (กำลังดำเนินการ) | ⚪ Not Started (ยังไม่เริ่ม)*
 
 ---
+
+
+<!-- AUTO-TRACKING-START -->
+
+### Assignments
+
+| รหัสงาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ |
+|---|---|---|---|
+| **ASS01** | [ASS01_683380406-7_Sec.3.pdf](ASSIGNMENTS/ASS01/ASS01_683380406-7_Sec.3.pdf) | 🟢 Completed | [เปิดโฟลเดอร์](ASSIGNMENTS/ASS01/) |
+| **ASS02** | [ASS02_683380406-7_Sec.3.pdf](ASSIGNMENTS/ASS02/ASS02_683380406-7_Sec.3.pdf)<br>[ASS02_683380406-7_Sec.3.pkt](ASSIGNMENTS/ASS02/ASS02_683380406-7_Sec.3.pkt) | 🟢 Completed | [เปิดโฟลเดอร์](ASSIGNMENTS/ASS02/) |
+| **ASS03** | [ASS03_Group20_Sec3.pdf](ASSIGNMENTS/ASS03/ASS03_Group20_Sec3.pdf)<br>[ASS03_Group20_Sec3.pkt](ASSIGNMENTS/ASS03/ASS03_Group20_Sec3.pkt) | 🟢 Completed | [เปิดโฟลเดอร์](ASSIGNMENTS/ASS03/) |
+
+### Laboratory
+
+| รหัสงาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ |
+|---|---|---|---|
+| **LAB01** | [Lab01_683380406-7.pdf](LABORATORY/LAB01/Lab01_683380406-7.pdf)<br>[Lab01_683380406-7.pkt](LABORATORY/LAB01/Lab01_683380406-7.pkt) | 🟢 Completed | [เปิดโฟลเดอร์](LABORATORY/LAB01/) |
+| **LAB02** | - | ⚪ Not Started | [เปิดโฟลเดอร์](LABORATORY/LAB02/) |
+
+### Certificates
+
+ยังไม่มีรายการ
+
+### Group Activities
+
+ยังไม่มีรายการ
+
+<!-- AUTO-TRACKING-END -->
