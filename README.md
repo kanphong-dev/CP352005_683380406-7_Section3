@@ -12,9 +12,6 @@
 - **กลุ่มเรียน (Section):** Section 3
 - **อีเมลมหาวิทยาลัย:** kanphong.a@kkumail.com
 
-
----
-
 ---
 
 ## 📋 ตารางติดตามการส่งงาน (Submission Tracking)
